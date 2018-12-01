@@ -1,15 +1,7 @@
-A casual game burglers and you have to use old ladies to block bullets
+The concept of our game is that you play a burglar trying to rob a bank and use hostages to protect yourself from the police. You do this by dragging, almost angry birds style, and throw your hostages at the laser sights. Each hostage is unique and collectible with their own backstory!
 
-Platformer with sack of old ladies
+You can collect money for high scores.
 
-or Burgler trying to escape with bag of old ladies
-
-Bounce off each other to block bullets
-Collect money for high score?
-
-Different types of hostages:
+Types of hostages:
 - Normal
-- Fat guy that absorbs bullets
-- Cops come in and attack them with hostages
-
-Each hostage has a name and backstory. (Collectables)
+- Obese man that absorbs bullets
